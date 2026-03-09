@@ -5,6 +5,13 @@
 **Free, local, TUI for generating stylish QR codes!**
 No accounts, No tracking, No subscriptions.
 
+<p align="center">
+  <img src="imgs/tui_preview.png" alt="TUI preview" width="100%">
+</p>
+
+<p align="center">
+  <img src="imgs/tui_styles.png" alt="TUI styles" width="100%">
+</p>
 
 
 ---

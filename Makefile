@@ -7,6 +7,9 @@ lint:
 build: lint
 	cargo build --release
 
+run: build
+	./target/release/cli-qr
+
 .PHONY: lib-upd lint build
 
 publish: build
