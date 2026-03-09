@@ -7,7 +7,7 @@ repository = "https://github.com/intelligent-medical-cloud/cli-qr"
 license = "Apache-2.0"
 authors = ["Intelligent Medical Cloud Inc. <info@imedcloud.ai>"]
 keywords = ["tui", "qr", "code", "generator"]
-categories = ["Command line utilities", "TUI"]
+categories = ["command-line-utilities", "graphics", "multimedia::images", "encoding"]
 exclude = ["target/"]
 
 [dependencies]
