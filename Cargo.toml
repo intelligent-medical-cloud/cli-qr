@@ -1,6 +1,6 @@
 [package]
 name = "cli-qr"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A fast and free TUI program to generate stylish and customizable QR codes"
 repository = "https://github.com/intelligent-medical-cloud/cli-qr"
