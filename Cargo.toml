@@ -1,18 +1,25 @@
 [package]
 name = "cli-qr"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 description = "A fast and free TUI program to generate stylish and customizable QR codes"
 repository = "https://github.com/intelligent-medical-cloud/cli-qr"
 license = "Apache-2.0"
 authors = ["Intelligent Medical Cloud Inc. <info@imedcloud.ai>"]
 keywords = ["tui", "qr", "code", "generator"]
-categories = ["command-line-utilities", "graphics", "multimedia::images", "encoding"]
+categories = [
+  "command-line-utilities",
+  "graphics",
+  "multimedia::images",
+  "encoding",
+]
 exclude = ["target/", "imgs/"]
 
 [dependencies]
 anyhow = "1.0.102"
 crossterm = "0.29.0"
-image = "0.25.9"
+image = "0.25.10"
 qrcode = "0.14.1"
-ratatui = "0.30.0"
+ratatui = "0.30.1"
+
+# -- ⚝ by Dave -- in NeoVim ⚝ --
